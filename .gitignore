@@ -1,0 +1,8 @@
+# compiled java classes
+*.class
+bin/
+
+# ide config
+.classpath
+.project
+.settings/
